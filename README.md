@@ -115,8 +115,7 @@ git clone https://github.com/yashjadhav0609/Customer-Segmentation-Revenue-Analys
 2. Open the Power BI files:
 
 ```text
-Dashboard/Credit_Card_Customer_Report.pbix
-Dashboard/Credit_Card_Transaction_Report.pbix
+Dashboard/Credit_card_project.pbix
 ```
 
 3. Open the files using Power BI Desktop.
