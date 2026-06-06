@@ -98,8 +98,8 @@ Customer Segmentation & Revenue Analysis/
 - Provides insights into Customer Demographics, highlighting revenue contribution by age group, income level, occupation, education, and state.
 - Analyzes Transaction Performance, showcasing revenue trends, card category performance, spending behavior, and key profitability drivers.
 
-![Customer Segmentation and Revenue Analysis](images/Customer_Dashboard.png)
-![Customer Segmentation and Revenue Analysis](images/Transaction_Dashboard.png)
+![Customer Segmentation and Revenue Analysis](Images/Customer_Dashboard.png)
+![Customer Segmentation and Revenue Analysis](Images/Transaction_Dashboard.png)
 
 ---
 <h2><a class="anchor" id="how-to-run-this-project"></a>How to Run This Project</h2>
